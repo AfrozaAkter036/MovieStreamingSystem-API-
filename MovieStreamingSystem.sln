@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MovieStreamingSystem", "MovieStreamingSystem\MovieStreamingSystem.csproj", "{FCEECAE8-7348-449F-AE85-18432ED2E229}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FCEECAE8-7348-449F-AE85-18432ED2E229}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FCEECAE8-7348-449F-AE85-18432ED2E229}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FCEECAE8-7348-449F-AE85-18432ED2E229}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FCEECAE8-7348-449F-AE85-18432ED2E229}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5F3CAC64-8CAF-4437-92FE-9EDF05EB0D44}
+	EndGlobalSection
+EndGlobal
